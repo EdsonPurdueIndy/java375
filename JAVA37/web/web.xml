@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="3.1"
+         xmlns="http://xmlns.jcp.org/xml/ns/javaee">
+
+    <servlet>
+        <servlet-name>ComputeLoanServlet</servlet-name>
+        <servlet-class>chapter37.ComputeLoanServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ComputeLoanServlet</servlet-name>
+        <url-pattern>/ComputeLoanServlet</url-pattern>
+    </servlet-mapping>
+
+</web-app>
